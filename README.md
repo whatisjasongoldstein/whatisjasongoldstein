@@ -5,7 +5,7 @@ You can find him hanging out with his dog by the grill.
 **Professional Stuff**
 
 - Hands-on EM that sometimes seen wearing a Product hat.
-- Currently the Director of Engineering at [Scientific American](https://www.scientificamerican.com/), reinventing a historic science publication to for the modern era.
+- Former Director of Engineering at [Scientific American](https://www.scientificamerican.com/), reinvented a historic science publication to for the modern era.
 - Previously spent 10 years at [The Atlantic](https://www.theatlantic.com/), leading a team focused on all things that fund journalism (adtech, sponsorships, events), and doing it in a way that's obsessive about the reader experience.
 
 -----
